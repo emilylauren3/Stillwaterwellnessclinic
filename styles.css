@@ -1216,6 +1216,37 @@ h3 {
   max-width: 760px;
 }
 
+.team-bio-subheading {
+  margin: 30px 0 14px;
+  color: var(--blue-deep);
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.modality-list {
+  max-width: 760px;
+  margin: 0;
+}
+
+.modality-list div {
+  padding: 18px 0;
+  border-top: 1px solid rgba(12, 32, 62, 0.18);
+}
+
+.modality-list dt {
+  color: var(--blue-deep);
+  font-weight: 600;
+}
+
+.modality-list dd {
+  margin: 7px 0 0;
+  color: var(--blue-deep);
+  line-height: 1.7;
+}
+
 .practice-update {
   max-width: 760px;
   margin: 0 0 28px;
