@@ -4,6 +4,15 @@ document.querySelectorAll("[data-header]").forEach((header) => {
 
   if (!navToggle || !nav) return;
 
+  const currentPage = window.location.pathname.split("/").pop() || "index.html";
+  nav.querySelectorAll("a[href]").forEach((link) => {
+    const linkPage = new URL(link.href, window.location.href).pathname.split("/").pop() || "index.html";
+    if (linkPage === currentPage) {
+      link.setAttribute("aria-current", "page");
+      link.closest(".nav-dropdown")?.classList.add("is-current");
+    }
+  });
+
   navToggle.addEventListener("click", () => {
     const isOpen = nav.classList.toggle("is-open");
     navToggle.setAttribute("aria-expanded", String(isOpen));
