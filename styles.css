@@ -1485,8 +1485,15 @@ h3 {
 }
 
 .modality-page-title {
-  width: min(1180px, calc(100vw - 40px));
-  overflow-wrap: anywhere;
+  width: 100%;
+  max-width: min(1180px, calc(100vw - 40px));
+  margin-inline: auto;
+  font-size: clamp(2.2rem, 4.4vw, 4.8rem);
+  letter-spacing: 0.12em;
+  overflow-wrap: normal;
+  white-space: normal;
+  word-break: normal;
+  text-wrap: balance;
 }
 
 .osteopathy-content {
